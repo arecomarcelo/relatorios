@@ -5492,3 +5492,12 @@ Realizado em Note_Oficial via Claude Code.
 - 📁 **Arquivos:** `requirements.txt`, `documentacao/Ajustes.md`, `Historico.md`.
 
 *Realizado em Note Oficial via Claude Code.*
+
+### 12:45 — Correções de segurança das bibliotecas
+
+- 🎯 Pedido: corrigir as falhas restantes do relatório de auditoria (Ondas 1 e 2).
+- 🔐 Novas versões: anyio==4.14.2, black==26.10.1, certifi==2026.11.20, dnspython==2.9.2, GitPython==3.2.1, h11==0.16.0, idna==3.22, itsdangerous==2.2.0, Jinja2==3.1.6, orjson==3.11.6, pathspec==1.0.4, pillow==13.0.0, protobuf==6.33.5, pyarrow==23.0.1, Pygments==2.20.0, pytest==9.0.3, python-dotenv==1.2.2, python-multipart==0.0.34, pytokens==0.4.1, requests==2.34.2, sqlparse==0.6.0, starlette==1.10.0, streamlit==1.66.1, tornado==6.6.2, typing-inspection==0.4.2, urllib3==2.8.1, uvicorn==0.58.0, websockets==17.4.
+- ✅ Testes iguais antes e depois com as versões da imagem; imagem anterior `rollback-20261216s`.
+- 📁 **Arquivos:** `requirements.txt`, `requirements.lock`, `documentacao/Ajustes.md`, `Historico.md`.
+
+*Realizado em Note Oficial via Claude Code.*

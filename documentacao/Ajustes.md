@@ -136,3 +136,9 @@ Realizado em Note_Oficial via Claude Code.
 - `requirements.txt`: Django 5.1.4 → 5.2.20. Troca de série autorizada pelo usuário: a 5.1 não recebe mais correções, e a CVE-2026-132092 (injeção de SQL em lookups `range`/`in` com `%`) e a CVE-2025-64459 (`_connector` em `Q`/QuerySet) só estão corrigidas na 5.2. Nenhuma outra biblioteca mudou (todas já fixadas com `==`; `django-stubs` já era 5.2.2).
 - Validação em ambiente temporário com as versões da imagem e banco descartável: `pip check`, `manage.py check`, `makemigrations --check` sem mudanças, 20 testes OK antes e depois, tela de login do Streamlit sem exceção, sem avisos `RemovedInDjango`.
 - Realizado em Note Oficial via Claude Code.
+
+### **12:45 - Commit — Correções de segurança das bibliotecas (auditoria de 16/12/2026)**
+- Skill com-manutencao-stack, Ondas 1 e 2 autorizadas pelo usuário (inclui trocas de versão principal). `requirements.txt`: anyio==4.14.2, black==26.10.1, certifi==2026.11.20, dnspython==2.9.2, GitPython==3.2.1, h11==0.16.0, idna==3.22, itsdangerous==2.2.0, Jinja2==3.1.6, orjson==3.11.6, pathspec==1.0.4, pillow==13.0.0, protobuf==6.33.5, pyarrow==23.0.1, Pygments==2.20.0, pytest==9.0.3, python-dotenv==1.2.2, python-multipart==0.0.34, pytokens==0.4.1, requests==2.34.2, sqlparse==0.6.0, starlette==1.10.0, streamlit==1.66.1, tornado==6.6.2, typing-inspection==0.4.2, urllib3==2.8.1, uvicorn==0.58.0, websockets==17.4. `requirements.lock` alinhado quando existe.
+- Validação em ambiente temporário com as versões da imagem e banco descartável (pgvector pg14): `pip check`, `manage.py check`, `makemigrations --check` sem mudanças e a suíte de testes inteira, iguais antes e depois.
+- Imagem anterior guardada na VPS como `rollback-20261216s`.
+- Realizado em Note Oficial via Claude Code.
