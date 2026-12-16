@@ -129,3 +129,10 @@ Realizado em Note_Oficial via Claude Code.
 
 ### **10:05 - Commit — Encerramento da sessão de 03/11/2026**
 - `Historico.md` e memórias do projeto (`.claude/memory/`) com o deploy da tela Vendedores / Ranking de Vendedores e o encerramento da sessão. Realizado em Note_Oficial via Claude Code.
+
+## 16/12/2026
+
+### **09:16 - Commit — Django 5.2.20 (correção de segurança CVE-2026-132092)**
+- `requirements.txt`: Django 5.1.4 → 5.2.20. Troca de série autorizada pelo usuário: a 5.1 não recebe mais correções, e a CVE-2026-132092 (injeção de SQL em lookups `range`/`in` com `%`) e a CVE-2025-64459 (`_connector` em `Q`/QuerySet) só estão corrigidas na 5.2. Nenhuma outra biblioteca mudou (todas já fixadas com `==`; `django-stubs` já era 5.2.2).
+- Validação em ambiente temporário com as versões da imagem e banco descartável: `pip check`, `manage.py check`, `makemigrations --check` sem mudanças, 20 testes OK antes e depois, tela de login do Streamlit sem exceção, sem avisos `RemovedInDjango`.
+- Realizado em Note Oficial via Claude Code.

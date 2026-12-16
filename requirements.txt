@@ -11,7 +11,7 @@ chardet==5.2.0
 charset-normalizer==3.4.1
 choreographer==1.1.2
 click==8.2.1
-Django==5.1.4
+Django==5.2.20
 django-stubs==5.2.2
 django-stubs-ext==5.2.2
 dnspython==2.8.0

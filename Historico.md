@@ -5481,3 +5481,14 @@ Realizado em Note_Oficial via Claude Code.
 - 📁 **Arquivos:** `.githooks/pre-commit` (conteúdo), `fix_formatters.py`, `format_quick.py`, `formata.py` (modo), `Historico.md`.
 
 *Realizado em Note Oficial via Claude Code.*
+
+## 📅 16/12/2026
+
+### 09:16 — Django 5.2.20 (CVE-2026-132092)
+
+- 🎯 Pedido: atualizar o Django nas apps que ficaram de fora da rodada de 15/12/2026 (rpa, relatorios e dashboard).
+- 🔐 Django 5.1.4 → 5.2.20: troca de série aprovada pelo usuário, porque a 5.1 não tem mais correções.
+- ✅ Testado com as versões da imagem num banco descartável: 20 testes OK, checagens sem problema, tela de login sem exceção. O dashboard foi o piloto e já está no ar. Imagem anterior guardada na VPS como `rollback-20261216`.
+- 📁 **Arquivos:** `requirements.txt`, `documentacao/Ajustes.md`, `Historico.md`.
+
+*Realizado em Note Oficial via Claude Code.*
