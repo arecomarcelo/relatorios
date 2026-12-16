@@ -142,3 +142,9 @@ Realizado em Note_Oficial via Claude Code.
 - Validação em ambiente temporário com as versões da imagem e banco descartável (pgvector pg14): `pip check`, `manage.py check`, `makemigrations --check` sem mudanças e a suíte de testes inteira, iguais antes e depois.
 - Imagem anterior guardada na VPS como `rollback-20261216s`.
 - Realizado em Note Oficial via Claude Code.
+
+### **13:43 - Commit — orjson removido (falhas sem correção publicada)**
+- O orjson 3.11.6 tinha 3 falhas (CVE-2026-111182, CVE-2026-111189, CVE-2026-120506) e nenhuma versão corrigida: a mais nova, 3.13.0, ainda é afetada (e por mais uma, CVE-2026-111186).
+- Nada no relatorios precisa dele: o código não o importa e as bibliotecas só o citam como extra opcional (`streamlit[charts]`, `streamlit[performance]`, `mypy[faster-cache]`), que não são instalados. Sem ele, o streamlit e o plotly usam o `json` padrão do Python.
+- `requirements.txt`: linha `orjson==3.11.6` removida. Validação: `pip check`, `manage.py check`, 20 testes OK, tela de login pelo AppTest sem exceção, `plotly.to_json`, `st.plotly_chart` e `st.bar_chart` funcionando sem o orjson. Imagem anterior `rollback-20261216t`.
+- Realizado em Note Oficial via Claude Code.

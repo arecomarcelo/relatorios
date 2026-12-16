@@ -5501,3 +5501,12 @@ Realizado em Note_Oficial via Claude Code.
 - 📁 **Arquivos:** `requirements.txt`, `requirements.lock`, `documentacao/Ajustes.md`, `Historico.md`.
 
 *Realizado em Note Oficial via Claude Code.*
+
+### 13:43 — orjson removido
+
+- 🎯 Pedido: corrigir o orjson, que sobrou na auditoria sem versão corrigida.
+- 🛠️ Removido do `requirements.txt`: nada no app depende dele (só extras opcionais não instalados); streamlit e plotly passam a usar o `json` padrão.
+- ✅ Testes, tela de login e gráficos conferidos sem ele.
+- 📁 **Arquivos:** `requirements.txt`, `documentacao/Ajustes.md`, `Historico.md`.
+
+*Realizado em Note Oficial via Claude Code.*
