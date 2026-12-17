@@ -60,7 +60,7 @@ expansão no remoto. Um deslize nisso fez uma senha gerada em produção ser per
 de ser gravada no `.env` (sem corromper nada — só precisou gerar outra).
 
 **Pendências conhecidas, fora do escopo desta migração:**
-- `.env` de dev local (`sga_db_local`, porta 5440) não tem os usuários `comex01`/
+- `.env` de dev local (`oficial_db_local`, porta 5440) não tem os usuários `comex01`/
   `marketing02` sincronizados de produção — só `admin`/`areco`/`desenv`/`comex01` existem
   lá hoje; útil saber para não reconferir do zero numa sessão futura.
 - Senhas de teste temporárias (`teste123`) foram definidas para `admin`/`areco`/`desenv`

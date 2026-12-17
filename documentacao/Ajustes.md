@@ -148,3 +148,11 @@ Realizado em Note_Oficial via Claude Code.
 - Nada no relatorios precisa dele: o código não o importa e as bibliotecas só o citam como extra opcional (`streamlit[charts]`, `streamlit[performance]`, `mypy[faster-cache]`), que não são instalados. Sem ele, o streamlit e o plotly usam o `json` padrão do Python.
 - `requirements.txt`: linha `orjson==3.11.6` removida. Validação: `pip check`, `manage.py check`, 20 testes OK, tela de login pelo AppTest sem exceção, `plotly.to_json`, `st.plotly_chart` e `st.bar_chart` funcionando sem o orjson. Imagem anterior `rollback-20261216t`.
 - Realizado em Note Oficial via Claude Code.
+
+
+## 17/12/2026
+
+### **13:21 - Commit — Banco local renomeado para `oficial_db_local`**
+- Referências ao banco local do legado atualizadas: container `sga_db_local` → `oficial_db_local`, banco `sga_multiapp` → `oficial_db`, `~/.sga_credentials` → `~/.oficial_credentials` (scripts `rodar-aplicacao.sh`/`predeploy.sh`, comentários, `.env.example`, documentação de estado atual e memórias). Registros históricos mantidos como estavam.
+- Arquivos alterados: .claude/memory/migracao_identidade_central.md, .claude/memory/projeto_natureza.md, .env.example, scripts/rodar-aplicacao.sh, documentacao/Ajustes.md
+- Realizado em Note Oficial via Claude Code.
